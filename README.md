@@ -45,8 +45,6 @@ notebooks/
   03_silver_transformation.py         # cleaning, DQ, PII masking, dedupe, MERGE upsert
   04_gold_aggregates.py               # business aggregates in Spark SQL + reconciliation
   99_simulate_new_day.py              # drops the next day's file to demo incremental loads
-docs/
-  INTERVIEW_GUIDE.md                  # design decisions, concepts, Q&A
 ```
 
 Notebooks are in Databricks **source format** (`# COMMAND ----------` cell separators). Import them via *Workspace → Import* or a Git folder.
